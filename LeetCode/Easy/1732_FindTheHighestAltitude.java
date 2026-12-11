@@ -6,11 +6,12 @@
 
 class Solution {
     public int largestAltitude(int[] gain) {
-        int[] arr = new int[gain.length+1];
-        for(int i=1;i<arr.length;i++){
-            arr[i]=arr[i-1]+gain[i-1];
+        int currentalt=0;
+        int maxalt=0;
+        for(int i=0;i<gain.length;i++){
+            currentalt+=gain[i];
+            maxalt=Math.max(currentalt,maxalt);
         }
-        Arrays.sort(arr);
-        return arr[arr.length-1];
+        return maxalt;
     }
 }
