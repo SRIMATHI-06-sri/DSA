@@ -7,7 +7,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 
 | Platform | Total Solved | Easy | Medium | Hard | Basic/School | Rank / Score |
 | --- | --- | --- | --- | --- | --- | --- |
-| [LeetCode](https://leetcode.com/u/Srimathisundar/) | 91 | 44 | 44 | 3 | - | #1,952,020 |
+| [LeetCode](https://leetcode.com/u/Srimathisundar/) | 92 | 44 | 45 | 3 | - | #1,952,020 |
 | [GeeksforGeeks](https://www.geeksforgeeks.org/profile/srimathiiii) | 80 | 37 | 26 | 1 | 16 | Score: 195 |
-| **Total** | **171** | **81** | **70** | **4** | **16** | - |
+| **Total** | **172** | **81** | **71** | **4** | **16** | - |
 <!-- COMMITDSA_END -->
